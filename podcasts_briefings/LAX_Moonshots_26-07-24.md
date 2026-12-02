@@ -5,9 +5,7 @@ date: 2026-07-24
 tags: Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross  
 ---
 
-# **Global AI Competition, Cybersecurity Breaches, and Scientific Advancement**
-
-## **Executive Summary**
+## **Summary**
 
 This document synthesizes key developments in Artificial Intelligence, cybersecurity, national science policy, and longevity research based on recent industry events and reporting. It highlights the shifting balance of power in global AI development, the emergence of autonomous cyber threats, and a fundamental restructuring of how scientific research is funded and executed in the United States.
 
