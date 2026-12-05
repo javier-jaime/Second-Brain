@@ -1,6 +1,6 @@
 ---
 
-title: Software Engineering in the AI EraAI Product Management  
+title: Software Engineering in the AI Era  
 date: 2026-11-29  
 tags: Lenny Rachitsky, Simon Willison  
 ---
