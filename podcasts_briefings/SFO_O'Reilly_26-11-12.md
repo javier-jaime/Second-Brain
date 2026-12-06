@@ -1,6 +1,6 @@
 ---
 
-title: Duncan Davidson on Personal AI Context and Software Paradigms  
+title: Personal AI Context and Software Paradigms  
 date: 2026-11-12  
 tags: Ben Lorica, Duncan Davidson  
 ---

@@ -1,6 +1,6 @@
 ---
 
-title: Christina Stathopoulos on Frontier AI Developments  
+title: Frontier AI Developments  
 date: 2026-11-30  
 tags: Christina Stathopoulos
 

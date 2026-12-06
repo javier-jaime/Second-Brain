@@ -1,6 +1,6 @@
 ---
 
-title: Christina Stathopoulos on AI Reality Check and Industry Developments  
+title: AI Reality Check and Industry Developments  
 date: 2026-11-20  
 tags: Christina Stathopoulos
 
