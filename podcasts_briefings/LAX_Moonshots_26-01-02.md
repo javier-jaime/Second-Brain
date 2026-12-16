@@ -1,7 +1,7 @@
 ---
 
 title: Global AI Investment Trends and Infrastructure Challenges  
-date: 2026-01-01  
+date: 2026-01-02  
 tags: Peter Diamandis, Dave Blundin, Anjney Midha, Bonnie Chan  
 ---
 
