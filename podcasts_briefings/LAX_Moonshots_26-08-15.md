@@ -1,6 +1,6 @@
 ---
 
-title: Energy & AI: Grid Bottlenecks, Frontier Solutions and Exponential Technologies  
+title: Energy & AI, Grid Bottlenecks, Frontier Solutions and Exponential Technologies  
 date: 2026-08-15  
 tags: Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross, Ramez Naam
 
