@@ -1,6 +1,6 @@
 ---
 
-title: NVIDIA's \$96.2B Quarter, China's 200,000 Fake Accounts, & OpenAI's New Chip  
+title: NVIDIA's $96.2B Quarter, China's 200,000 Fake Accounts, & OpenAI's New Chip  
 date: 2026-08-29  
 tags: Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross  
 ---
