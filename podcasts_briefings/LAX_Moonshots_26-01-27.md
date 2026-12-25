@@ -15,7 +15,7 @@ The transition to a posthuman economy is being fueled by unprecedented capital i
 
 * **Infrastructure Investment:** [Jensen Huang](https://www.linkedin.com/in/jenhsunhuang), CEO of **Nvidia**, states that the world is currently several hundred billion dollars into a buildout that will eventually require trillions of dollars in infrastructure.  
   "There are trillions of dollars of infrastructure that needs to be built out, and it is sensible because all of these contexts have to be processed, so that the AI, so that the models can generate the intelligence necessary to power the applications that ultimately sit on top."  
-* **Labor Market Transformation:** [Dario Amodei](https://en.wikipedia.org/wiki/Dario_Amodei), CEO of **Anthropic**, estimates the total global labor economy at 50 trillion dollars per year. He suggests that AI industry revenue could reasonably capture 10% of that market.  
+* **Labor Market Transformation:** [Dario Amodei](https://en.wikipedia.org/wiki/Dario_Amodei), CEO of **Anthropic**, estimates the total global labor economy at \$50 trillion per year. He suggests that AI industry revenue could reasonably capture 10% of that market.  
   "I could easily imagine that the revenue of the industry, or even single companies if it is even 10% of that, could be \$5 trillion a year."  
 * **Recursive Self-Improvement:** Analysts suggest that the market has already priced in the era of Recursive Self-Improvement (RSI), where AI models assist in developing more advanced versions of themselves. This contributes to the rapid metabolism of the industry, which creates significant fatigue among frontier lab leaders.
 

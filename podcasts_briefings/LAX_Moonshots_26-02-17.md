@@ -68,8 +68,8 @@ AI is no longer limited to coding and text generation, it is increasingly becomi
 The physical requirements to sustain AI growth are immense, involving significant investments in power and hardware.
 
 * **Energy Consumption**: Data centers now account for 7% of United States electric demand. **Anthropic** has pledged to cover 100% of infrastructure upgrade costs for its data centers to mitigate power price hikes.  
-* **Capital Expenditure**: **OpenAI** is planning a 100 billion dollar infrastructure spend as it prepares for a potential one trillion dollar valuation.  
-* **Chip Production**: **TSMC** is investing 100 billion dollars in four Arizona based fabs. Once completed, these facilities could represent 30% of **TSMC** total output.  
+* **Capital Expenditure**: **OpenAI** is planning a \$100 billion infrastructure spend as it prepares for a potential one trillion dollar valuation.  
+* **Chip Production**: **TSMC** is investing \$100 billion in four Arizona based fabs. Once completed, these facilities could represent 30% of **TSMC** total output.  
 * **Alternative Power**: There is speculation regarding the long term necessity of space based solar power or [Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson) swarms to overcome terrestrial energy and launch constraints.
 
 ## **Economic and Societal Transformations**

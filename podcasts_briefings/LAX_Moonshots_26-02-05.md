@@ -75,7 +75,7 @@ Major technology firms are engaged in a capital intensive race to secure compute
 
 ### **Strategic Mergers and Investments**
 
-* **SpaceX and xAI:** The merger of these entities, valued at over 1 trillion dollars, aims to achieve [Kardashev](https://en.wikipedia.org/wiki/Nikolai_Kardashev) level two civilization status. **SpaceX** has filed plans with the FCC for a [Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson) swarm consisting of one million orbital data center satellites.  
+* **SpaceX and xAI:** The merger of these entities, valued at over \$1 trillion, aims to achieve [Kardashev](https://en.wikipedia.org/wiki/Nikolai_Kardashev) level two civilization status. **SpaceX** has filed plans with the FCC for a [Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson) swarm consisting of one million orbital data center satellites.  
 * **Amazon and OpenAI:** **Amazon** is reportedly seeking a 50% stake in **OpenAI**'s \$100 billion financing round, a move seen as a defensive strategy to protect its **AWS** core from AI driven automation.  
 * **Tesla:** The company is pivoting away from luxury vehicles to focus on the cyber cab and Optimus Robotics, with 9.5 million square feet of manufacturing space planned for Robot production.
 

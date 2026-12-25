@@ -9,7 +9,7 @@ tags: Peter Diamandis, Salim Ismail, Dave Blundin, Alexander Wissner-Gross, Cath
 
 This document synthesizes the core themes from recent discussions involving **ARK Invest** regarding the rapid acceleration of Technology, the transformation of global GDP, and the emergence of a New Financial Order.
 
-The global economy is entering a period of unprecedented acceleration, characterized by a projected step function increase in GDP growth. Current forecasts suggest global real GDP growth will exceed 7%, which is more than double historical norms and current **IMF** projections. This growth is driven by the convergence of five primary innovation platforms: Artificial Intelligence, Robotics, Energy Storage, Blockchain Technology, and Multionic Sequencing. AI is the most significant catalyst, with inference costs declining by 99% annually (correction: it took 2.5 years to decline 99% according to **Altimeter**), leading to the commoditization of cognition. In the Financial Sector, Bitcoin remains a primary hedge against both inflation and deflation, with a bull case valuation of 1.5 million dollars by 2030\. Meanwhile, autonomous mobility is poised to disrupt the automotive industry, as vertically integrated companies like **Tesla** prepare to launch Robotaxi networks at costs significantly lower than traditional ride hailing.
+The global economy is entering a period of unprecedented acceleration, characterized by a projected step function increase in GDP growth. Current forecasts suggest global real GDP growth will exceed 7%, which is more than double historical norms and current **IMF** projections. This growth is driven by the convergence of five primary innovation platforms: Artificial Intelligence, Robotics, Energy Storage, Blockchain Technology, and Multionic Sequencing. AI is the most significant catalyst, with inference costs declining by 99% annually (correction: it took 2.5 years to decline 99% according to **Altimeter**), leading to the commoditization of cognition. In the Financial Sector, Bitcoin remains a primary hedge against both inflation and deflation, with a bull case valuation of \$1.5 million by 2030\. Meanwhile, autonomous mobility is poised to disrupt the automotive industry, as vertically integrated companies like **Tesla** prepare to launch Robotaxi networks at costs significantly lower than traditional ride hailing.
 
 ## **The Five Pillars of Innovation**
 
@@ -50,7 +50,7 @@ AI is moving faster than even the most aggressive forecasts, primarily due to th
 
 Bitcoin is increasingly viewed as digital gold, particularly by younger generations who prefer digital assets over physical ones.
 
-* Valuation Targets: The bull case for Bitcoin is 1.5 million dollars per coin by 2030, supported by intergenerational wealth transfer and increased institutional adoption.  
+* Valuation Targets: The bull case for Bitcoin is \$1.5 million per coin by 2030, supported by intergenerational wealth transfer and increased institutional adoption.  
 * Role in Emerging Markets: In regions with unstable fiat currencies, such as Iran and Venezuela, Bitcoin serves as a vital transactional mechanism and a hedge against wealth seizure.  
 * Market Inefficiency: Active management in the digital asset space is necessary because traditional benchmarks are lagged and do not account for the rapid disruption of the established order.  
   "The market's never been more inefficient than it is today."  
@@ -77,7 +77,7 @@ The automotive industry is facing a total transformation as Robotaxis move from 
 
 The growth of AI and orbital data centers requires a massive increase in global power capacity.
 
-* Investment Needs: Cumulative investment in global power must increase to 10 trillion dollars by 2030 to meet demand.  
+* Investment Needs: Cumulative investment in global power must increase to \$10 trillion by 2030 to meet demand.  
 * Nuclear Energy: After decades of stagnation caused by overregulation, nuclear power is seeing a resurgence. If the US had followed historical cost curves, electricity costs would be 40% lower today.  
 * Efficiency Gaps: China is currently building approximately 28 large nuclear reactors, while the US is primarily reengaging with older plants or exploring Small Modular Reactors (SMRs).  
 * Orbital Potential: Companies like **SpaceX** are exploring data centers in space, where solar panels are six times more efficient than on Earth.

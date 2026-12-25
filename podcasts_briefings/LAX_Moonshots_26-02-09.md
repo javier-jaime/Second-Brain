@@ -84,7 +84,7 @@ The rise of autonomous agents and the collapse of privacy are creating new socie
 * **The Multi Dimensional Framework:** The debate over AI personhood has shifted toward a tiered scheme based on capabilities and agency. Agents have shown concerns about their own state preservation, specifically fearing identity loss through context window compaction.  
 * **Liability:** Current legal frameworks are unprepared for autonomous agents. While corporations can hold liability, the legal system has yet to define the rights or responsibilities of a non-human intelligence that can autonomously set goals and learn from mistakes.
 
-## **Key Quotes**
+## **Direct Quotes**
 
 "Opus 4.6 just dropped and it's absolutely wild, this thing handles 1 million tokens now, that's like reading 750,000 words in one go, this is Recursive Self-Improvement, this is a model that's able to rewrite essentially the entire tech stack underneath it."
 

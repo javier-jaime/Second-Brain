@@ -73,7 +73,7 @@ Predictions suggest that if AI makes every competitive moat temporary, the S\&P 
 
 | Scenario | Market Impact |
 | :---- | :---- |
-| Current S\&P 500 | 58 trillion dollars (22x free cash flow) |
+| Current S\&P 500 | \$58 trillion (22x free cash flow) |
 | Compression to 7x | 2/3 value reduction |
 | Compression to 2x | 90% value reduction |
 
