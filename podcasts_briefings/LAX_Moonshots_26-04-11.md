@@ -13,7 +13,7 @@ The global technological landscape is undergoing a massive transformation, chara
 
 ### **SpaceX Valuation and Strategic Roadmap**
 
-**SpaceX** is currently pricing its initial public offering with a target valuation of \$2 trillion, making it one of the largest financial events in history. The valuation is supported by a 50% profit margin, with revenues expected to double by 2026\. The financial breakdown of the company reveals a heavy reliance on its communications infrastructure rather than traditional launch services.
+**SpaceX** is currently pricing its Initial Public Offering (IPO) with a target valuation of \$2 trillion, making it one of the largest financial events in history. The valuation is supported by a 50% profit margin, with revenues expected to double by 2026\. The financial breakdown of the company reveals a heavy reliance on its communications infrastructure rather than traditional launch services.
 
 * **Valuation Composition**: Between 75 and 80% of the valuation is attributed to the satellite internet division, whereas launch services account for 15 to 18%. **NASA** services contribute approximately 5%.  
 * **Operational Sequence**: The strategic progression involves using satellite profitability to fund data centers, followed by lunar refueling, and ultimately Mars missions.  
@@ -22,7 +22,7 @@ The global technological landscape is undergoing a massive transformation, chara
 
 ### **Lunar and Interplanetary Missions**
 
-The Artemis program has marked a return to human lunar exploration after a 54 year hiatus. While government funding remains subject to political cycles, private sector wealth and the development of the Starship Vehicle have created a more resilient path for Space Expansion.
+The Artemis program has marked a return to human lunar exploration after a 54 year hiatus. While Government funding remains subject to political cycles, private sector wealth and the development of the Starship Vehicle have created a more resilient path for Space Expansion.
 
 * **Artemis Timeline**: Artemis 3 is scheduled for 2027 to test docking maneuvers, followed by Artemis 4 in 2028, which aims for a crewed landing at the lunar south pole to access water ice.  
 * **Nuclear Propulsion**: New missions such as Dragonfly and Europa Clipper are utilizing nuclear power for Deep Space Exploration.  
